@@ -4,7 +4,9 @@
 
 A small player that shows how to work with a sound file on iOS: play, pause, reset, position and volume. Written in SwiftUI with `AVAudioPlayer`.
 
-<!-- shots -->
+| Stopped | Playing |
+| :---: | :---: |
+| <img src="docs/screenshots/stopped.png" width="220" alt="Stopped"> | <img src="docs/screenshots/playing.png" width="220" alt="Playing"> |
 
 ## How it works
 
